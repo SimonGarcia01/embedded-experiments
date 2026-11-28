@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/containers/maps/maps.cpp",
+                "${workspaceFolder}/cpp/containers/sets/sets.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/maps/maps.exe"
+                "${workspaceFolder}/cpp/containers/sets/sets.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
