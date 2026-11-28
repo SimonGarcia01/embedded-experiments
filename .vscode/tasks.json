@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/containers/sets/sets.cpp",
+                "${workspaceFolder}/cpp/containers/deque/deque.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/sets/sets.exe"
+                "${workspaceFolder}/cpp/containers/deque/deque.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
