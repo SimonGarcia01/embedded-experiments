@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/containers/deque/deque.cpp",
+                "${workspaceFolder}/cpp/containers/queue/queue.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/deque/deque.exe"
+                "${workspaceFolder}/cpp/containers/queue/queue.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
