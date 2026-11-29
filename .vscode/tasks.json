@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/containers/stack/stack.cpp",
+                "${workspaceFolder}/cpp/containers/linked_list/list.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/stack/stack.exe"
+                "${workspaceFolder}/cpp/containers/linked_list/list.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
