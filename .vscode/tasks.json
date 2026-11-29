@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/containers/queues/priority_queue/priority_queue.cpp",
+                "${workspaceFolder}/cpp/containers/queues/priority_queue/alert_priority.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/queues/priority_queue/priority_queue.exe"
+                "${workspaceFolder}/cpp/containers/queues/priority_queue/alert_priority.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
