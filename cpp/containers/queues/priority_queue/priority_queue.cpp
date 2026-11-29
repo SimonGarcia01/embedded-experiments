@@ -2,20 +2,42 @@
 #include <iostream>
 
 int main() {
-    std::priority_queue<int> intPriorityQueue;
+    //This is the default priority queue which is a max heap
+    std::priority_queue<int> intPriorityQueueDescending;
 
-    intPriorityQueue.push(10);
-    intPriorityQueue.push(20);
-    intPriorityQueue.push(30);
+
+
+    intPriorityQueueDescending.push(10);
+    intPriorityQueueDescending.push(20);
+    intPriorityQueueDescending.push(30);
 
     //Process the first reading
-    std::cout << "First value: " << intPriorityQueue.top() << '\n';
-    intPriorityQueue.pop();
+    std::cout << "[Descending] First value: " << intPriorityQueueDescending.top() << '\n';
+    intPriorityQueueDescending.pop();
 
-    intPriorityQueue.push(40);
 
-    while(!intPriorityQueue.empty()) {
-        std::cout << "Value: " << intPriorityQueue.top() << '\n';
-        intPriorityQueue.pop();
+    intPriorityQueueDescending.push(40);
+
+    while(!intPriorityQueueDescending.empty()) {
+        std::cout << "[Descending] Value: " << intPriorityQueueDescending.top() << '\n';
+        intPriorityQueueDescending.pop();
+    }
+
+    //This is a priority queue for a min heap
+    std::priority_queue<int, std::vector<int>, std::greater<int>> intPriorityQueueAscending;
+
+    intPriorityQueueAscending.push(10);
+    intPriorityQueueAscending.push(20);
+    intPriorityQueueAscending.push(30);
+
+    //Process the first reading
+    std::cout << "[Ascending] First value: " << intPriorityQueueAscending.top() << '\n';
+    intPriorityQueueAscending.pop();
+
+    intPriorityQueueAscending.push(40);
+
+    while(!intPriorityQueueAscending.empty()) {
+        std::cout << "[Ascending] Value: " << intPriorityQueueAscending.top() << '\n';
+        intPriorityQueueAscending.pop();
     }
 }
