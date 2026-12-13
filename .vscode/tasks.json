@@ -11,9 +11,9 @@
                 "-Wextra",
                 "-Wpedantic",
                 "-g",
-                "${workspaceFolder}/cpp/classes/composition/composition.cpp",
+                "${workspaceFolder}/cpp/classes/inheritance/multiple_inheritance.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/classes/composition/composition"
+                "${workspaceFolder}/cpp/classes/inheritance/multiple_inheritance"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
