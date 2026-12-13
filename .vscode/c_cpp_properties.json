@@ -1,9 +1,9 @@
 {
     "configurations": [
         {
-            "name": "Windows GCC",
-            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
-            "intelliSenseMode": "windows-gcc-x64",
+            "name": "Linux GCC",
+            "compilerPath": "/usr/bin/g++",
+            "intelliSenseMode": "linux-gcc-x64",
             "cppStandard": "c++20",
             "includePath": [
                 "${workspaceFolder}/**"

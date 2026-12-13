@@ -4,7 +4,7 @@
         {
             "label": "Build C++ experiment",
             "type": "process",
-            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "command": "/usr/bin/g++",
             "args": [
                 "-std=c++20",
                 "-Wall",
@@ -13,7 +13,7 @@
                 "-g",
                 "${workspaceFolder}/cpp/containers/linked_list/list.cpp",
                 "-o",
-                "${workspaceFolder}/cpp/containers/linked_list/list.exe"
+                "${workspaceFolder}/cpp/containers/linked_list/list"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"

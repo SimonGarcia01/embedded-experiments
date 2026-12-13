@@ -5,10 +5,10 @@
             "name": "Debug C++ experiment",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/cpp/first.exe",
+            "program": "${workspaceFolder}/cpp/containers/linked_list/list",
             "cwd": "${workspaceFolder}",
             "MIMode": "gdb",
-            "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
+            "miDebuggerPath": "/usr/bin/gdb",
             "preLaunchTask": "Build C++ experiment",
             "externalConsole": false,
             "stopAtEntry": false
